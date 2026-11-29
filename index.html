@@ -5,26 +5,32 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#762b32">
+
 <title>S Vishva & S Sona | Wedding Invitation</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
 :root {
-  --cream: #f8f0df;
+  --cream: #f7edda;
   --ivory: #fffaf0;
   --maroon: #762b32;
   --deep: #4b2027;
   --gold: #b49355;
-  --gold-light: #d9c18a;
+  --gold-light: #dfc995;
   --text: #49352c;
 }
 
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+}
 
 body {
   margin: 0;
@@ -35,26 +41,13 @@ body {
 }
 
 section {
-  padding: 75px 20px;
+  padding: 80px 20px;
   position: relative;
-}
-
-.ornament {
-  color: var(--gold);
-  font-size: 25px;
-  letter-spacing: 8px;
-  margin: 15px 0;
+  overflow: hidden;
 }
 
 .tamil {
   font-family: 'Noto Serif Tamil', serif;
-}
-
-.eyebrow {
-  color: var(--maroon);
-  font-size: 14px;
-  letter-spacing: 4px;
-  text-transform: uppercase;
 }
 
 h1, h2, h3 {
@@ -64,13 +57,27 @@ h1, h2, h3 {
 
 h2 {
   color: var(--maroon);
-  font-size: clamp(30px, 5vw, 44px);
+  font-size: clamp(30px, 5vw, 45px);
   margin: 12px 0;
 }
 
 p {
   line-height: 1.8;
   font-size: 19px;
+}
+
+.eyebrow {
+  color: var(--maroon);
+  font-size: 13px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+.ornament {
+  color: var(--gold);
+  font-size: 25px;
+  letter-spacing: 8px;
+  margin: 15px 0;
 }
 
 .gold-line {
@@ -80,84 +87,184 @@ p {
   margin: 22px auto;
 }
 
-/* HERO */
+/* =========================
+   HERO / INVITATION COVER
+========================= */
 
 .hero {
   min-height: 100vh;
-  padding: 55px 20px;
+  padding: 55px 24px;
   display: flex;
   align-items: center;
   justify-content: center;
+  position: relative;
+  overflow: hidden;
+
   background:
-    radial-gradient(ellipse at center, #fffaf0 0%, #f8f0df 65%, #ead9b8 100%);
+    radial-gradient(ellipse at 5% 5%, #e5a03d 0%, transparent 12%),
+    radial-gradient(ellipse at 95% 5%, #e5a03d 0%, transparent 12%),
+    radial-gradient(ellipse at 5% 95%, #d98c35 0%, transparent 13%),
+    radial-gradient(ellipse at 95% 95%, #d98c35 0%, transparent 13%),
+    linear-gradient(135deg, #ead8b9, #fff9ed 50%, #ead8b9);
+}
+
+/* Decorative flowers */
+
+.hero::before {
+  content: "✿";
+  position: absolute;
+  top: 12px;
+  left: 15px;
+  color: #c87532;
+  font-size: 75px;
+  text-shadow: 25px 20px 0 #e7a34c;
+  opacity: .75;
+}
+
+.hero::after {
+  content: "✿";
+  position: absolute;
+  bottom: 12px;
+  right: 15px;
+  color: #d18a3d;
+  font-size: 75px;
+  text-shadow: -25px -20px 0 #e7a34c;
+  opacity: .75;
 }
 
 .hero-frame {
   width: min(100%, 850px);
-  padding: 45px 22px;
-  border: 1px solid var(--gold);
+  padding: 55px 25px;
+  position: relative;
+  z-index: 1;
+
+  background:
+    linear-gradient(
+      rgba(255,250,240,.96),
+      rgba(255,250,240,.96)
+    );
+
+  border: 2px solid var(--gold);
   outline: 1px solid var(--gold-light);
   outline-offset: 7px;
-  position: relative;
+
+  box-shadow: 0 15px 45px rgba(76,42,24,.15);
 }
 
-.hero-frame:before,
-.hero-frame:after {
-  content: "✦";
-  color: var(--gold);
-  font-size: 25px;
+/* Ornamental arch */
+
+.hero-frame::before {
+  content: "";
   position: absolute;
+  inset: 12px;
+  border: 1px solid #d3b779;
+  border-radius: 170px 170px 0 0;
+  pointer-events: none;
 }
 
-.hero-frame:before { top: 10px; left: 12px; }
-.hero-frame:after { bottom: 10px; right: 12px; }
+.hero-frame::after {
+  content: "✿";
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 26px;
+  color: var(--gold);
+}
 
-.ganesha {
-  color: var(--maroon);
-  font-size: 44px;
-  margin-bottom: 10px;
+.murugan {
+  position: relative;
+  z-index: 2;
+  color: var(--gold);
+  font-family: 'Noto Serif Tamil', serif;
+  font-size: 45px;
+  font-weight: 700;
+  margin-bottom: 5px;
 }
 
 .hero .blessing {
-  font-size: 19px;
+  position: relative;
+  z-index: 2;
   color: var(--maroon);
+  font-size: 19px;
+}
+
+.hero .subtitle {
+  position: relative;
+  z-index: 2;
+  color: var(--gold);
+  font-size: 15px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin-top: 28px;
 }
 
 .hero h1 {
+  position: relative;
+  z-index: 2;
   color: var(--maroon);
-  font-size: clamp(44px, 9vw, 82px);
-  line-height: 1.12;
-  margin: 22px 0 10px;
+  font-size: clamp(45px, 9vw, 82px);
+  line-height: 1.1;
+  margin: 25px 0 12px;
 }
 
 .ampersand {
   display: block;
   color: var(--gold);
-  font-size: 42px;
-  margin: 5px;
-}
-
-.hero .subtitle {
-  font-size: 18px;
-  letter-spacing: 5px;
-  color: var(--gold);
-  text-transform: uppercase;
+  font-size: 39px;
+  margin: 8px;
 }
 
 .hero-date {
-  margin-top: 30px;
   color: var(--maroon);
-  font-size: 23px;
+  font-size: 24px;
+  letter-spacing: 3px;
+  margin-top: 30px;
 }
 
 .scroll-note {
-  margin-top: 35px;
   color: var(--gold);
-  font-size: 14px;
+  font-size: 12px;
   letter-spacing: 3px;
+  margin-top: 28px;
 }
 
-/* INVITATION */
+/* Hanging flower garlands */
+
+.garlands {
+  display: flex;
+  justify-content: space-between;
+  position: absolute;
+  top: 12px;
+  left: 25px;
+  right: 25px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.garland {
+  width: 25px;
+  height: 110px;
+  border-left: 2px solid #71804d;
+  border-right: 2px solid #71804d;
+  border-radius: 0 0 50% 50%;
+  background:
+    radial-gradient(circle, #fffaf0 3px, transparent 4px)
+    center / 12px 13px repeat-y;
+  position: relative;
+}
+
+.garland::after {
+  content: "🌺";
+  position: absolute;
+  bottom: -18px;
+  left: -9px;
+  font-size: 19px;
+}
+
+/* =========================
+   INVITATION MESSAGE
+========================= */
 
 .invitation {
   background: var(--ivory);
@@ -166,7 +273,7 @@ p {
 .invitation-message {
   max-width: 720px;
   margin: 30px auto;
-  font-size: 20px;
+  font-size: 21px;
 }
 
 .tamil-message {
@@ -177,19 +284,26 @@ p {
   line-height: 2.1;
 }
 
-/* COUPLE PHOTO */
+/* =========================
+   COUPLE PHOTO
+========================= */
 
 .couple-section {
-  background: var(--cream);
+  background:
+    radial-gradient(circle at 0 0, #ead5b0, transparent 30%),
+    radial-gradient(circle at 100% 100%, #ead5b0, transparent 30%),
+    var(--cream);
 }
 
 .photo-frame {
   max-width: 470px;
   margin: 35px auto;
   padding: 12px;
-  border: 1px solid var(--gold);
+  border: 2px solid var(--gold);
+  outline: 1px solid var(--gold-light);
+  outline-offset: 5px;
   background: var(--ivory);
-  box-shadow: 0 12px 35px rgba(70, 35, 25, 0.12);
+  box-shadow: 0 12px 35px rgba(70,35,25,.15);
 }
 
 .photo-frame img {
@@ -201,19 +315,30 @@ p {
 
 .photo-caption {
   margin-top: 20px;
-  font-size: 30px;
+  font-size: 34px;
   color: var(--maroon);
 }
 
-/* COUNTDOWN */
+/* =========================
+   COUNTDOWN
+========================= */
 
 .countdown-section {
-  background: var(--maroon);
+  background:
+    radial-gradient(circle at top, #8b4146, transparent 65%),
+    var(--maroon);
   color: var(--ivory);
+  border-top: 5px double var(--gold);
+  border-bottom: 5px double var(--gold);
 }
 
-.countdown-section h2 { color: var(--gold-light); }
-.countdown-section .eyebrow { color: var(--gold-light); }
+.countdown-section h2 {
+  color: var(--gold-light);
+}
+
+.countdown-section .eyebrow {
+  color: var(--gold-light);
+}
 
 .countdown {
   display: flex;
@@ -227,7 +352,7 @@ p {
   min-width: 105px;
   padding: 20px 12px;
   border: 1px solid var(--gold);
-  background: rgba(255,255,255,0.04);
+  background: rgba(255,255,255,.04);
 }
 
 .time-box strong {
@@ -238,12 +363,14 @@ p {
 }
 
 .time-box span {
-  font-size: 13px;
+  font-size: 12px;
   letter-spacing: 2px;
   text-transform: uppercase;
 }
 
-/* EVENTS */
+/* =========================
+   EVENT LOCATIONS
+========================= */
 
 .events {
   background: var(--ivory);
@@ -251,17 +378,31 @@ p {
 
 .event-card {
   max-width: 650px;
-  margin: 28px auto;
-  padding: 35px 22px;
+  margin: 30px auto;
+  padding: 38px 22px;
+  position: relative;
+
   background: var(--cream);
-  border: 1px solid var(--gold-light);
-  box-shadow: 0 8px 25px rgba(70,35,25,0.06);
+  border: 1px solid var(--gold);
+  box-shadow: 0 8px 25px rgba(70,35,25,.08);
 }
 
-.event-card h3 {
-  color: var(--maroon);
-  font-size: 30px;
-  margin: 8px 0;
+.event-card::before {
+  content: "✿";
+  position: absolute;
+  top: 8px;
+  left: 12px;
+  color: var(--gold);
+  font-size: 23px;
+}
+
+.event-card::after {
+  content: "✿";
+  position: absolute;
+  bottom: 8px;
+  right: 12px;
+  color: var(--gold);
+  font-size: 23px;
 }
 
 .event-icon {
@@ -269,23 +410,29 @@ p {
   color: var(--gold);
 }
 
+.event-card h3 {
+  color: var(--maroon);
+  font-size: 32px;
+  margin: 10px 0;
+}
+
 .event-card .venue-name {
   color: var(--maroon);
-  font-size: 22px;
+  font-size: 23px;
   font-weight: 600;
 }
 
 .map-button {
   display: inline-block;
   margin-top: 18px;
-  padding: 12px 26px;
+  padding: 13px 25px;
   color: white;
   background: var(--maroon);
   text-decoration: none;
   font-family: Arial, sans-serif;
-  font-size: 13px;
+  font-size: 12px;
   letter-spacing: 1px;
-  transition: 0.3s;
+  transition: .3s;
 }
 
 .map-button:hover {
@@ -293,21 +440,31 @@ p {
   color: var(--deep);
 }
 
-/* FOOTER */
+/* =========================
+   FOOTER
+========================= */
 
 .footer {
-  background: var(--deep);
+  position: relative;
+  overflow: hidden;
+  background:
+    repeating-linear-gradient(
+      45deg,
+      #762b32,
+      #762b32 8px,
+      #64232b 8px,
+      #64232b 16px
+    );
+
+  border-top: 6px double var(--gold);
+  border-bottom: 6px double var(--gold);
   color: var(--ivory);
-  padding: 60px 20px;
+  padding: 65px 20px;
 }
 
 .footer h2 {
   color: var(--gold-light);
-  font-size: 38px;
-}
-
-.footer p {
-  font-size: 18px;
+  font-size: 42px;
 }
 
 .footer .tamil {
@@ -315,10 +472,14 @@ p {
   font-size: 20px;
 }
 
+/* =========================
+   SCROLL ANIMATION
+========================= */
+
 .fade {
   opacity: 0;
   transform: translateY(25px);
-  transition: opacity 0.8s ease, transform 0.8s ease;
+  transition: opacity .8s ease, transform .8s ease;
 }
 
 .fade.show {
@@ -326,54 +487,149 @@ p {
   transform: translateY(0);
 }
 
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
 @media (max-width: 500px) {
-  section { padding: 60px 16px; }
-  .hero-frame { padding: 35px 14px; }
-  .time-box { min-width: 70px; padding: 15px 8px; }
-  .time-box strong { font-size: 29px; }
-  .time-box span { font-size: 10px; }
+
+  section {
+    padding: 60px 16px;
+  }
+
+  .hero {
+    padding: 35px 17px;
+  }
+
+  .hero-frame {
+    padding: 55px 15px;
+  }
+
+  .hero-frame::before {
+    inset: 8px;
+  }
+
+  .hero .subtitle {
+    font-size: 11px;
+    letter-spacing: 2px;
+  }
+
+  .hero h1 {
+    font-size: 48px;
+  }
+
+  .murugan {
+    font-size: 37px;
+  }
+
+  .time-box {
+    min-width: 70px;
+    padding: 15px 8px;
+  }
+
+  .time-box strong {
+    font-size: 29px;
+  }
+
+  .time-box span {
+    font-size: 10px;
+  }
+
+  .garlands {
+    left: 17px;
+    right: 17px;
+  }
+
+  .garland {
+    height: 75px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .fade {
+    transition: none;
+  }
 }
 </style>
 </head>
 
 <body>
 
-<!-- HERO -->
-<section class="hero">
-  <div class="hero-frame fade">
-    <div class="ganesha"></div>
+<!-- =========================
+     HERO / WEDDING COVER
+========================= -->
 
-    <p class="blessing tamil">ஸ்ரீ முருகன் துணை</p>
+<section class="hero">
+
+  <div class="hero-frame fade">
+
+    <div class="garlands">
+      <div class="garland"></div>
+      <div class="garland"></div>
+    </div>
+
+    <div class="murugan">வேல்</div>
+
+    <p class="blessing tamil">
+      ஸ்ரீ முருகன் துணை
+    </p>
 
     <div class="ornament">✧ ❖ ✧</div>
 
-    <p class="subtitle">Together with our families</p>
+    <p class="subtitle">
+      Together with our families
+    </p>
 
-    <h1>S Vishva
+    <h1>
+      S Vishva
       <span class="ampersand">&</span>
       S Sona
     </h1>
 
     <div class="gold-line"></div>
 
-    <p class="hero-date">28 · JANUARY · 2027</p>
-    <p class="tamil">வியாழக்கிழமை</p>
+    <p class="hero-date">
+      28 · JANUARY · 2027
+    </p>
+
+    <p class="tamil">
+      வியாழக்கிழமை
+    </p>
 
     <div class="ornament">❖ ✧ ❖</div>
 
-    <p class="scroll-note">YOU ARE CORDIALLY INVITED</p>
-    <p class="scroll-note">↓ SCROLL TO EXPLORE ↓</p>
+    <p class="scroll-note">
+      YOU ARE CORDIALLY INVITED
+    </p>
+
+    <p class="scroll-note">
+      ↓ SCROLL TO EXPLORE ↓
+    </p>
+
   </div>
 </section>
 
-<!-- INVITATION -->
+
+<!-- =========================
+     WEDDING INVITATION
+========================= -->
+
 <section class="invitation fade">
-  <p class="eyebrow">A celebration of love</p>
+
+  <p class="eyebrow">
+    A celebration of love
+  </p>
+
   <h2>Wedding Invitation</h2>
+
   <div class="gold-line"></div>
 
   <p class="invitation-message">
-    With the blessings of the Almighty and our beloved families,
+    With the blessings of Lord Murugan and our beloved families,
     we joyfully invite you to celebrate the wedding of
     <strong>S Vishva</strong> and <strong>S Sona</strong>.
     Your presence and blessings will make our special day
@@ -393,101 +649,204 @@ p {
     <br>
     எங்களுக்கு மகிழ்ச்சி அளிக்கும்.
   </p>
+
 </section>
 
-<!-- COUPLE -->
+
+<!-- =========================
+     COUPLE PHOTO
+========================= -->
+
 <section class="couple-section fade">
-  <p class="eyebrow">The bride & groom</p>
+
+  <p class="eyebrow">
+    The bride & groom
+  </p>
+
   <h2>Two Hearts, One Journey</h2>
+
   <div class="gold-line"></div>
 
   <div class="photo-frame">
-    <img src="assets/couple-photo.jpg"
-         alt="S Vishva and S Sona">
+
+    <!--
+    IMPORTANT:
+    Keep your couple photo inside the assets folder.
+    Exact filename: couple-photo.jpg
+    -->
+
+    <img
+      src="./assets/couple-photo.jpg"
+      alt="S Vishva and S Sona"
+      loading="lazy"
+      onerror="this.style.display='none'; document.getElementById('photo-error').style.display='block';"
+    >
+
+    <p id="photo-error" style="display:none; color:#762b32; padding:25px;">
+      Couple photo not found.
+      Please check the assets folder and image filename.
+    </p>
+
   </div>
 
-  <p class="photo-caption">Vishva & Sona</p>
-  <p>One beautiful beginning. A lifetime of togetherness.</p>
+  <p class="photo-caption">
+    Vishva & Sona
+  </p>
+
+  <p>
+    One beautiful beginning. A lifetime of togetherness.
+  </p>
+
 </section>
 
-<!-- COUNTDOWN -->
+
+<!-- =========================
+     COUNTDOWN
+========================= -->
+
 <section class="countdown-section fade">
-  <p class="eyebrow">The celebration begins in</p>
+
+  <p class="eyebrow">
+    The celebration begins in
+  </p>
+
   <h2>Counting Every Moment</h2>
 
+  <div class="ornament">✧ ❖ ✧</div>
+
   <div class="countdown">
+
     <div class="time-box">
       <strong id="days">00</strong>
       <span>Days</span>
     </div>
+
     <div class="time-box">
       <strong id="hours">00</strong>
       <span>Hours</span>
     </div>
+
     <div class="time-box">
       <strong id="minutes">00</strong>
       <span>Minutes</span>
     </div>
+
     <div class="time-box">
       <strong id="seconds">00</strong>
       <span>Seconds</span>
     </div>
+
   </div>
 
   <p id="countdown-message" class="tamil">
     எங்கள் திருமண நாளை எதிர்நோக்குகிறோம்
   </p>
+
 </section>
 
-<!-- EVENTS -->
+
+<!-- =========================
+     WEDDING EVENTS
+========================= -->
+
 <section class="events fade">
-  <p class="eyebrow">Join us for the celebration</p>
+
+  <p class="eyebrow">
+    Join us for the celebration
+  </p>
+
   <h2>Wedding Events</h2>
+
   <div class="gold-line"></div>
 
+
   <!-- MARRIAGE -->
+
   <div class="event-card">
+
     <div class="event-icon">❖</div>
-    <p class="eyebrow">The sacred ceremony</p>
+
+    <p class="eyebrow">
+      The sacred ceremony
+    </p>
+
     <h3>Marriage</h3>
-    <p class="venue-name">Saram Murugar</p>
+
+    <p class="venue-name">
+      Saram Murugar
+    </p>
+
     <p>
-      Subramanian Koil Street,<br>
+      Subramanian Koil Street,
+      <br>
       Saram, Puducherry – 605013
     </p>
-    <a class="map-button"
-       href="https://www.google.com/maps/search/?api=1&query=Saram+Murugar+Subramanian+Koil+Street+Saram+Puducherry+605013"
-       target="_blank" rel="noopener">
-       VIEW MARRIAGE LOCATION
+
+    <a
+      class="map-button"
+      href="https://www.google.com/maps/search/?api=1&query=Saram+Murugar+Subramanian+Koil+Street+Saram+Puducherry+605013"
+      target="_blank"
+      rel="noopener"
+    >
+      VIEW MARRIAGE LOCATION
     </a>
+
   </div>
+
 
   <!-- RECEPTION -->
+
   <div class="event-card">
+
     <div class="event-icon">✧</div>
-    <p class="eyebrow">Celebrate with us</p>
+
+    <p class="eyebrow">
+      Celebrate with us
+    </p>
+
     <h3>Reception</h3>
-    <p class="venue-name">Keerthi Mahal</p>
+
+    <p class="venue-name">
+      Keerthi Mahal
+    </p>
+
     <p>
-      Lenin Street,<br>
-      Opposite Mani Megalai School,<br>
+      Lenin Street,
+      <br>
+      Opposite Mani Megalai School,
+      <br>
       Kuyavarpalayam, Puducherry
     </p>
-    <a class="map-button"
-       href="https://www.google.com/maps/search/?api=1&query=Keerthi+Mahal+Lenin+Street+opposite+Mani+Megalai+School+Kuyavarpalayam+Puducherry"
-       target="_blank" rel="noopener">
-       VIEW RECEPTION LOCATION
+
+    <a
+      class="map-button"
+      href="https://www.google.com/maps/search/?api=1&query=Keerthi+Mahal+Lenin+Street+opposite+Mani+Megalai+School+Kuyavarpalayam+Puducherry"
+      target="_blank"
+      rel="noopener"
+    >
+      VIEW RECEPTION LOCATION
     </a>
+
   </div>
+
 </section>
 
-<!-- FOOTER -->
+
+<!-- =========================
+     FOOTER
+========================= -->
+
 <footer class="footer">
+
   <div class="ornament">✧ ❖ ✧</div>
 
-  <p class="eyebrow">With love and blessings</p>
+  <p class="eyebrow" style="color:#dfc995;">
+    With love and blessings
+  </p>
 
-  <h2>Vishva & Sona</h2>
+  <h2>
+    Vishva & Sona
+  </h2>
 
   <p class="tamil">
     உங்கள் வருகையை அன்புடன் எதிர்பார்க்கிறோம்
@@ -495,56 +854,104 @@ p {
 
   <div class="ornament">❖ ✧ ❖</div>
 
-  <p>28 January 2027 · Puducherry</p>
-  <p style="font-size:13px; opacity:0.7;">
+  <p>
+    28 January 2027 · Puducherry
+  </p>
+
+  <p style="font-size:12px; opacity:.7;">
     MADE WITH LOVE
   </p>
+
 </footer>
 
+
+<!-- =========================
+     JAVASCRIPT
+========================= -->
+
 <script>
+
 // Wedding countdown - India Standard Time
-const weddingDate = new Date("2027-01-28T00:00:00+05:30").getTime();
+
+const weddingDate =
+  new Date("2027-01-28T00:00:00+05:30").getTime();
 
 function updateCountdown() {
+
   const now = Date.now();
   const difference = weddingDate - now;
 
   if (difference <= 0) {
+
     document.getElementById("days").textContent = "00";
     document.getElementById("hours").textContent = "00";
     document.getElementById("minutes").textContent = "00";
     document.getElementById("seconds").textContent = "00";
+
     document.getElementById("countdown-message").textContent =
       "இன்று திருமண நாள்! வாழ்த்துகள்!";
+
     return;
   }
 
-  const days = Math.floor(difference / (1000 * 60 * 60 * 24));
-  const hours = Math.floor((difference / (1000 * 60 * 60)) % 24);
-  const minutes = Math.floor((difference / (1000 * 60)) % 60);
-  const seconds = Math.floor((difference / 1000) % 60);
+  const days = Math.floor(
+    difference / (1000 * 60 * 60 * 24)
+  );
+
+  const hours = Math.floor(
+    (difference / (1000 * 60 * 60)) % 24
+  );
+
+  const minutes = Math.floor(
+    (difference / (1000 * 60)) % 60
+  );
+
+  const seconds = Math.floor(
+    (difference / 1000) % 60
+  );
 
   document.getElementById("days").textContent = days;
-  document.getElementById("hours").textContent = String(hours).padStart(2, "0");
-  document.getElementById("minutes").textContent = String(minutes).padStart(2, "0");
-  document.getElementById("seconds").textContent = String(seconds).padStart(2, "0");
+
+  document.getElementById("hours").textContent =
+    String(hours).padStart(2, "0");
+
+  document.getElementById("minutes").textContent =
+    String(minutes).padStart(2, "0");
+
+  document.getElementById("seconds").textContent =
+    String(seconds).padStart(2, "0");
 }
 
 updateCountdown();
+
 setInterval(updateCountdown, 1000);
 
-// Scroll reveal animation
-const observer = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add("show");
-    }
-  });
-}, { threshold: 0.12 });
 
-document.querySelectorAll(".fade").forEach(element => {
+// Scroll reveal animation
+
+const observer = new IntersectionObserver(
+  (entries) => {
+
+    entries.forEach((entry) => {
+
+      if (entry.isIntersecting) {
+
+        entry.target.classList.add("show");
+
+      }
+
+    });
+
+  },
+  { threshold: 0.12 }
+);
+
+document.querySelectorAll(".fade").forEach((element) => {
+
   observer.observe(element);
+
 });
+
 </script>
 
 </body>
