@@ -1,209 +1,551 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#f8f0df">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#762b32">
 <title>S Vishva & S Sona | Wedding Invitation</title>
-<meta name="description" content="With the blessings of the Almighty, S Vishva and S Sona invite you to celebrate their wedding on 28 January 2027 in Puducherry.">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{--ivory:#f8f0df;--paper:#fffaf0;--maroon:#762b32;--gold:#b49355;--ink:#49352c;--muted:#806d5d}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ivory);color:var(--ink);font-family:"DM Sans",sans-serif}
-a{color:inherit}.serif{font-family:"Cormorant Garamond",serif}.tamil{font-family:"Noto Serif Tamil",serif}
-.topline{height:5px;background:linear-gradient(90deg,var(--maroon),var(--gold),var(--maroon))}
-nav{position:sticky;top:0;z-index:10;background:rgba(248,240,223,.94);backdrop-filter:blur(12px);border-bottom:1px solid #d9c69d}
-.navinner{max-width:1100px;margin:auto;padding:12px 22px;display:flex;justify-content:space-between;align-items:center;gap:15px}
-.brand{font-family:"Cormorant Garamond",serif;color:var(--maroon);font-size:22px;font-weight:700}
-.navlinks{display:flex;gap:18px;flex-wrap:wrap;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
-.navlinks a{text-decoration:none;color:var(--muted)}.navlinks a:hover{color:var(--maroon)}
-section{padding:76px 20px}.wrap{max-width:980px;margin:auto}.center{text-align:center}
-.eyebrow{color:var(--gold);letter-spacing:.22em;text-transform:uppercase;font-size:11px;font-weight:600}
-h1,h2,h3,p{margin-top:0}h1,h2,h3{font-family:"Cormorant Garamond",serif;font-weight:600}
-h1{font-size:clamp(48px,9vw,92px);line-height:.92;color:var(--maroon);margin:22px 0 12px}
-h2{font-size:clamp(38px,6vw,58px);color:var(--maroon);margin-bottom:14px}
-h3{font-size:29px;color:var(--maroon);margin-bottom:8px}
-p{line-height:1.8}
-.hero{min-height:88vh;display:grid;place-items:center;padding:60px 20px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 0%,#fffdf6 0%,var(--ivory) 60%,#eee0c4 100%)}
-.hero:before,.hero:after{content:"";position:absolute;width:230px;height:230px;border:1px solid #c5a96d;border-radius:50%;opacity:.55}
-.hero:before{top:-130px;left:-100px;box-shadow:0 0 0 14px transparent,0 0 0 15px #c5a96d,0 0 0 30px transparent,0 0 0 31px #c5a96d}
-.hero:after{bottom:-140px;right:-100px;box-shadow:0 0 0 15px var(--ivory),0 0 0 16px #c5a96d,0 0 0 31px var(--ivory),0 0 0 32px #c5a96d}
-.hero-card{width:min(760px,100%);padding:clamp(28px,6vw,64px);text-align:center;border:1px solid var(--gold);outline:1px solid #d9c69d;outline-offset:8px;background:rgba(255,250,240,.72);position:relative}
-.om{font-size:30px;color:var(--gold);margin-bottom:14px}
-.hero .sub{letter-spacing:.18em;text-transform:uppercase;font-size:11px;color:var(--muted)}
-.heart{color:var(--gold);font-size:28px;margin:6px}
-.date{font-family:"Cormorant Garamond",serif;color:var(--maroon);font-size:26px;letter-spacing:.1em}
-.divider{display:flex;align-items:center;gap:15px;justify-content:center;margin:25px auto;color:var(--gold)}
-.divider:before,.divider:after{content:"";height:1px;width:75px;background:var(--gold)}
-.button{display:inline-block;margin-top:18px;padding:13px 22px;border:1px solid var(--gold);color:var(--maroon);text-decoration:none;text-transform:uppercase;letter-spacing:.12em;font-size:11px;font-weight:600}
-.button:hover{background:var(--maroon);color:#fffaf0;border-color:var(--maroon)}
-.intro{background:var(--paper)}
-.tamil-line{font-family:"Noto Serif Tamil",serif;font-size:clamp(18px,3vw,23px);color:var(--maroon);line-height:2}
-.photo-frame{max-width:520px;margin:30px auto 22px;padding:9px;border:1px solid var(--gold);background:#fffaf0;box-shadow:0 14px 35px #4b32151a}
-.photo-frame img{display:block;width:100%;height:auto;max-height:760px;object-fit:contain}
-.caption{color:var(--muted);font-style:italic}
-.countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:650px;margin:30px auto}
-.countbox{padding:20px 8px;background:var(--paper);border:1px solid #d9c69d}
-.countbox strong{display:block;font-family:"Cormorant Garamond",serif;color:var(--maroon);font-size:42px;line-height:1}
-.countbox span{display:block;margin-top:8px;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-.eventcard{max-width:680px;margin:28px auto 0;padding:35px 24px;background:var(--paper);border:1px solid var(--gold);text-align:center}
-.eventdate{font-family:"Cormorant Garamond",serif;font-size:30px;color:var(--maroon)}
-.
-<div class="detail-grid">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Noto+Serif+Tamil:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-  <article class="detail-card">
-    <div class="detail-icon">✧</div>
-    <h3>Wedding Ceremony</h3>
-    <p><strong>Thursday, 28 January 2027</strong></p>
-    <p class="address">
-      <strong>Saram Murugar</strong><br>
-      Subramanian Koil St,<br>
+<style>
+:root {
+  --cream: #f8f0df;
+  --ivory: #fffaf0;
+  --maroon: #762b32;
+  --deep: #4b2027;
+  --gold: #b49355;
+  --gold-light: #d9c18a;
+  --text: #49352c;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  color: var(--text);
+  background: var(--cream);
+  font-family: 'Cormorant Garamond', serif;
+  text-align: center;
+}
+
+section {
+  padding: 75px 20px;
+  position: relative;
+}
+
+.ornament {
+  color: var(--gold);
+  font-size: 25px;
+  letter-spacing: 8px;
+  margin: 15px 0;
+}
+
+.tamil {
+  font-family: 'Noto Serif Tamil', serif;
+}
+
+.eyebrow {
+  color: var(--maroon);
+  font-size: 14px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 500;
+}
+
+h2 {
+  color: var(--maroon);
+  font-size: clamp(30px, 5vw, 44px);
+  margin: 12px 0;
+}
+
+p {
+  line-height: 1.8;
+  font-size: 19px;
+}
+
+.gold-line {
+  width: 75px;
+  height: 2px;
+  background: var(--gold);
+  margin: 22px auto;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 100vh;
+  padding: 55px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(ellipse at center, #fffaf0 0%, #f8f0df 65%, #ead9b8 100%);
+}
+
+.hero-frame {
+  width: min(100%, 850px);
+  padding: 45px 22px;
+  border: 1px solid var(--gold);
+  outline: 1px solid var(--gold-light);
+  outline-offset: 7px;
+  position: relative;
+}
+
+.hero-frame:before,
+.hero-frame:after {
+  content: "✦";
+  color: var(--gold);
+  font-size: 25px;
+  position: absolute;
+}
+
+.hero-frame:before { top: 10px; left: 12px; }
+.hero-frame:after { bottom: 10px; right: 12px; }
+
+.ganesha {
+  color: var(--maroon);
+  font-size: 44px;
+  margin-bottom: 10px;
+}
+
+.hero .blessing {
+  font-size: 19px;
+  color: var(--maroon);
+}
+
+.hero h1 {
+  color: var(--maroon);
+  font-size: clamp(44px, 9vw, 82px);
+  line-height: 1.12;
+  margin: 22px 0 10px;
+}
+
+.ampersand {
+  display: block;
+  color: var(--gold);
+  font-size: 42px;
+  margin: 5px;
+}
+
+.hero .subtitle {
+  font-size: 18px;
+  letter-spacing: 5px;
+  color: var(--gold);
+  text-transform: uppercase;
+}
+
+.hero-date {
+  margin-top: 30px;
+  color: var(--maroon);
+  font-size: 23px;
+}
+
+.scroll-note {
+  margin-top: 35px;
+  color: var(--gold);
+  font-size: 14px;
+  letter-spacing: 3px;
+}
+
+/* INVITATION */
+
+.invitation {
+  background: var(--ivory);
+}
+
+.invitation-message {
+  max-width: 720px;
+  margin: 30px auto;
+  font-size: 20px;
+}
+
+.tamil-message {
+  max-width: 750px;
+  margin: 25px auto;
+  color: var(--maroon);
+  font-size: 19px;
+  line-height: 2.1;
+}
+
+/* COUPLE PHOTO */
+
+.couple-section {
+  background: var(--cream);
+}
+
+.photo-frame {
+  max-width: 470px;
+  margin: 35px auto;
+  padding: 12px;
+  border: 1px solid var(--gold);
+  background: var(--ivory);
+  box-shadow: 0 12px 35px rgba(70, 35, 25, 0.12);
+}
+
+.photo-frame img {
+  width: 100%;
+  display: block;
+  height: auto;
+  object-fit: cover;
+}
+
+.photo-caption {
+  margin-top: 20px;
+  font-size: 30px;
+  color: var(--maroon);
+}
+
+/* COUNTDOWN */
+
+.countdown-section {
+  background: var(--maroon);
+  color: var(--ivory);
+}
+
+.countdown-section h2 { color: var(--gold-light); }
+.countdown-section .eyebrow { color: var(--gold-light); }
+
+.countdown {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.time-box {
+  min-width: 105px;
+  padding: 20px 12px;
+  border: 1px solid var(--gold);
+  background: rgba(255,255,255,0.04);
+}
+
+.time-box strong {
+  display: block;
+  font-size: 38px;
+  color: var(--gold-light);
+  font-weight: 500;
+}
+
+.time-box span {
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+/* EVENTS */
+
+.events {
+  background: var(--ivory);
+}
+
+.event-card {
+  max-width: 650px;
+  margin: 28px auto;
+  padding: 35px 22px;
+  background: var(--cream);
+  border: 1px solid var(--gold-light);
+  box-shadow: 0 8px 25px rgba(70,35,25,0.06);
+}
+
+.event-card h3 {
+  color: var(--maroon);
+  font-size: 30px;
+  margin: 8px 0;
+}
+
+.event-icon {
+  font-size: 35px;
+  color: var(--gold);
+}
+
+.event-card .venue-name {
+  color: var(--maroon);
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.map-button {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 12px 26px;
+  color: white;
+  background: var(--maroon);
+  text-decoration: none;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.map-button:hover {
+  background: var(--gold);
+  color: var(--deep);
+}
+
+/* FOOTER */
+
+.footer {
+  background: var(--deep);
+  color: var(--ivory);
+  padding: 60px 20px;
+}
+
+.footer h2 {
+  color: var(--gold-light);
+  font-size: 38px;
+}
+
+.footer p {
+  font-size: 18px;
+}
+
+.footer .tamil {
+  color: var(--gold-light);
+  font-size: 20px;
+}
+
+.fade {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.fade.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 500px) {
+  section { padding: 60px 16px; }
+  .hero-frame { padding: 35px 14px; }
+  .time-box { min-width: 70px; padding: 15px 8px; }
+  .time-box strong { font-size: 29px; }
+  .time-box span { font-size: 10px; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-frame fade">
+    <div class="ganesha">ॐ</div>
+
+    <p class="blessing tamil">ஸ்ரீ விநாயகா துணை</p>
+
+    <div class="ornament">✧ ❖ ✧</div>
+
+    <p class="subtitle">Together with our families</p>
+
+    <h1>S Vishva
+      <span class="ampersand">&</span>
+      S Sona
+    </h1>
+
+    <div class="gold-line"></div>
+
+    <p class="hero-date">28 · JANUARY · 2027</p>
+    <p class="tamil">வியாழக்கிழமை</p>
+
+    <div class="ornament">❖ ✧ ❖</div>
+
+    <p class="scroll-note">YOU ARE CORDIALLY INVITED</p>
+    <p class="scroll-note">↓ SCROLL TO EXPLORE ↓</p>
+  </div>
+</section>
+
+<!-- INVITATION -->
+<section class="invitation fade">
+  <p class="eyebrow">A celebration of love</p>
+  <h2>Wedding Invitation</h2>
+  <div class="gold-line"></div>
+
+  <p class="invitation-message">
+    With the blessings of the Almighty and our beloved families,
+    we joyfully invite you to celebrate the wedding of
+    <strong>S Vishva</strong> and <strong>S Sona</strong>.
+    Your presence and blessings will make our special day
+    even more memorable.
+  </p>
+
+  <div class="ornament">✧ ❖ ✧</div>
+
+  <p class="tamil-message tamil">
+    இறைவனின் அருளுடனும், பெரியோர்களின் ஆசியுடனும்
+    <br>
+    எங்கள் திருமண விழாவிற்கு தங்களையும்
+    <br>
+    தங்கள் குடும்பத்தினரையும் அன்புடன் அழைக்கிறோம்.
+    <br>
+    தங்களின் வருகையும் வாழ்த்துகளும்
+    <br>
+    எங்களுக்கு மகிழ்ச்சி அளிக்கும்.
+  </p>
+</section>
+
+<!-- COUPLE -->
+<section class="couple-section fade">
+  <p class="eyebrow">The bride & groom</p>
+  <h2>Two Hearts, One Journey</h2>
+  <div class="gold-line"></div>
+
+  <div class="photo-frame">
+    <img src="assets/couple-photo.jpg"
+         alt="S Vishva and S Sona">
+  </div>
+
+  <p class="photo-caption">Vishva & Sona</p>
+  <p>One beautiful beginning. A lifetime of togetherness.</p>
+</section>
+
+<!-- COUNTDOWN -->
+<section class="countdown-section fade">
+  <p class="eyebrow">The celebration begins in</p>
+  <h2>Counting Every Moment</h2>
+
+  <div class="countdown">
+    <div class="time-box">
+      <strong id="days">00</strong>
+      <span>Days</span>
+    </div>
+    <div class="time-box">
+      <strong id="hours">00</strong>
+      <span>Hours</span>
+    </div>
+    <div class="time-box">
+      <strong id="minutes">00</strong>
+      <span>Minutes</span>
+    </div>
+    <div class="time-box">
+      <strong id="seconds">00</strong>
+      <span>Seconds</span>
+    </div>
+  </div>
+
+  <p id="countdown-message" class="tamil">
+    எங்கள் திருமண நாளை எதிர்நோக்குகிறோம்
+  </p>
+</section>
+
+<!-- EVENTS -->
+<section class="events fade">
+  <p class="eyebrow">Join us for the celebration</p>
+  <h2>Wedding Events</h2>
+  <div class="gold-line"></div>
+
+  <!-- MARRIAGE -->
+  <div class="event-card">
+    <div class="event-icon">❖</div>
+    <p class="eyebrow">The sacred ceremony</p>
+    <h3>Marriage</h3>
+    <p class="venue-name">Saram Murugar</p>
+    <p>
+      Subramanian Koil Street,<br>
       Saram, Puducherry – 605013
     </p>
     <a class="map-button"
        href="https://www.google.com/maps/search/?api=1&query=Saram+Murugar+Subramanian+Koil+Street+Saram+Puducherry+605013"
        target="_blank" rel="noopener">
-       Wedding Location ↗
+       VIEW MARRIAGE LOCATION
     </a>
-  </article>
+  </div>
 
-  <article class="detail-card">
-    <div class="detail-icon">♧</div>
-    <h3>Wedding Reception</h3>
-    <p class="address">
-      <strong>Keerthi Maghal</strong><br>
-      Lenin Street, opposite Mani Megalai School,<br>
-      Kuyavarpalayam, Puducherry – 605013
+  <!-- RECEPTION -->
+  <div class="event-card">
+    <div class="event-icon">✧</div>
+    <p class="eyebrow">Celebrate with us</p>
+    <h3>Reception</h3>
+    <p class="venue-name">Keerthi Mahal</p>
+    <p>
+      Lenin Street,<br>
+      Opposite Mani Megalai School,<br>
+      Kuyavarpalayam, Puducherry
     </p>
     <a class="map-button"
-       href="https://www.google.com/maps/search/?api=1&query=Keerthi+Maghal+Lenin+Street+opposite+Mani+Megalai+School+Kuyavarpalayam+Puducherry+605013"
+       href="https://www.google.com/maps/search/?api=1&query=Keerthi+Mahal+Lenin+Street+opposite+Mani+Megalai+School+Kuyavarpalayam+Puducherry"
        target="_blank" rel="noopener">
-       Reception Location ↗
+       VIEW RECEPTION LOCATION
     </a>
-  </article>
-
-</div>
-
-.address{font-size:17px;line-height:1.9}
-.note{font-size:12px;color:var(--muted)}
-footer{padding:50px 20px;text-align:center;background:var(--maroon);color:#f8f0df}
-footer .serif{font-size:36px;color:#e7d2a4}
-.reveal{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}.reveal.visible{opacity:1;transform:none}
-@media(max-width:650px){.navinner{align-items:flex-start;flex-direction:column}.navlinks{gap:12px}.hero{min-height:80vh}.countdown{grid-template-columns:repeat(2,1fr)}section{padding:58px 18px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}}
-</style>
-</head>
-<body>
-<div class="topline"></div>
-<nav><div class="navinner"><div class="brand">Vishva ♥ Sona</div><div class="navlinks"><a href="#invitation">Invitation</a><a href="#couple">The Couple</a><a href="#countdown">Countdown</a><a href="#venue">Venue</a></div></div></nav>
-
-<header class="hero" id="home">
-  <div class="hero-card">
-    <div class="om tamil">ௐ</div>
-    <div class="eyebrow tamil">
-ஸ்ரீ முருகன் துணை
-</div>
-    <p class="sub" style="margin-top:24px">With the blessings of the Almighty</p>
-    <h1>S Vishva <span class="heart">♥</span><br>S Sona</h1>
-    <div class="divider">✥</div>
-    <p class="sub">Joyfully invite you to celebrate their wedding</p>
-    <div class="date">28 · 01 · 2027</div>
-    <p class="sub" style="margin-top:8px">Thursday · Puducherry</p>
-    <a class="button" href="#invitation">Scroll to explore</a>
-  </div>
-</header>
-
-<section class="intro" id="invitation"><div class="wrap center reveal">
-  <div class="eyebrow">A sacred beginning</div>
-  <h2 class="tamil">திருமண அழைப்பிதழ்</h2>
-  <p class="tamil">இறைவன் திருவருளாலும், பெரியோர்களின் ஆசியாலும்,</p>
-  <p class="tamil">எங்கள் இல்லத் திருமண விழாவில் தாங்களும் தங்கள் குடும்பத்தினரும் கலந்து கொண்டு மணமக்களை வாழ்த்தி சிறப்பிக்குமாறு அன்புடன் அழைக்கிறோம்.</p>
-  <div class="divider">❖</div>
-  <p class="tamil" style="color:var(--maroon)">தங்கள் வருகையை அன்புடன் எதிர்பார்க்கிறோம்</p>
-</div></section>
-
-<section id="couple"><div class="wrap center reveal">
-  <div class="eyebrow tamil">இணையும் இரு இதயங்கள்</div>
-  <h2>Meet the Couple</h2>
-  <p class="caption">Two souls, one beautiful journey</p>
-  <div class="photo-frame"><img src="assets/couple-photo.jpg" alt="S Vishva and S Sona together"></div>
-  <h3>S Vishva <span style="color:var(--gold)">♥</span> S Sona</h3>
-  <p class="caption">Together with our families, we begin a beautiful new chapter of love, happiness and togetherness.</p>
-</div></section>
-
-<section id="countdown" class="intro"><div class="wrap center reveal">
-  <div class="eyebrow">Save the date</div><h2>The Wedding Day</h2>
-  <div class="date">28 January 2027 · Thursday</div>
-  <div class="countdown" aria-live="polite">
-    <div class="countbox"><strong id="days">—</strong><span>Days</span></div>
-    <div class="countbox"><strong id="hours">—</strong><span>Hours</span></div>
-    <div class="countbox"><strong id="minutes">—</strong><span>Minutes</span></div>
-    <div class="countbox"><strong id="seconds">—</strong><span>Seconds</span></div>
-  </div>
-  <p class="note">Countdown is based on midnight at the start of the wedding date in India. Muhurtham time can be added when confirmed.</p>
-</div></section>
-
-
-<section id="venue">
-  <div class="wrap center reveal">
-    <div class="eyebrow">Join us in celebration</div>
-    <h2>Wedding & Reception Venues</h2>
-
-    <div class="eventcard">
-      <div class="eventdate">28 January 2027</div>
-      <h3 class="tamil">திருமண விழா</h3>
-      <p class="address">
-        <strong>Saram Murugar</strong><br>
-        Subramanian Koil St,<br>
-        Saram, Puducherry – 605013
-      </p>
-      <a class="button" target="_blank" rel="noopener"
-        href="https://www.google.com/maps/search/?api=1&query=Saram+Murugar+Subramanian+Koil+St+Saram+Puducherry+605013">
-        Wedding Location
-      </a>
-    </div>
-
-    <div class="eventcard">
-      <h3 class="tamil">வரவேற்பு விழா</h3>
-      <p class="address">
-        <strong>Keerthi Maghal</strong><br>
-        Lenin Street, opposite Mani Megalai School,<br>
-        Kuyavarpalayam, Puducherry – 605013
-      </p>
-      <a class="button" target="_blank" rel="noopener"
-        href="https://www.google.com/maps/search/?api=1&query=Keerthi+Maghal+Lenin+Street+opposite+Mani+Megalai+School+Kuyavarpalayam+Puducherry+605013">
-        Reception Location
-      </a>
-    </div>
-
-    <p class="note" style="margin-top:18px">
-      Your presence and blessings will make our celebration special.
-    </p>
   </div>
 </section>
 
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="ornament">✧ ❖ ✧</div>
 
-<section class="intro"><div class="wrap center reveal">
-  <div class="eyebrow">With love and blessings</div>
-  <h2 class="tamil">அன்புடன் அழைக்கிறோம்</h2>
-  <p>We look forward to celebrating this special day with you.</p>
-  <div class="divider">✥</div>
-  <h3>S Vishva ♥ S Sona</h3>
-  <div class="date">28 · 01 · 2027</div>
-</div></section>
-<footer><div class="serif">Vishva ♥ Sona</div><p class="tamil">நன்றி · வணக்கம்</p><small>Made with love for our wedding celebration</small></footer>
+  <p class="eyebrow">With love and blessings</p>
+
+  <h2>Vishva & Sona</h2>
+
+  <p class="tamil">
+    உங்கள் வருகையை அன்புடன் எதிர்பார்க்கிறோம்
+  </p>
+
+  <div class="ornament">❖ ✧ ❖</div>
+
+  <p>28 January 2027 · Puducherry</p>
+  <p style="font-size:13px; opacity:0.7;">
+    MADE WITH LOVE
+  </p>
+</footer>
+
 <script>
-const target = new Date("2027-01-28T00:00:00+05:30").getTime();
-function tick(){
- const diff=target-Date.now();
- if(diff<=0){["days","hours","minutes","seconds"].forEach(id=>document.getElementById(id).textContent="0");return;}
- const vals={days:Math.floor(diff/86400000),hours:Math.floor(diff%86400000/3600000),minutes:Math.floor(diff%3600000/60000),seconds:Math.floor(diff%60000/1000)};
- Object.entries(vals).forEach(([id,v])=>document.getElementById(id).textContent=String(v).padStart(2,"0"));
+// Wedding countdown - India Standard Time
+const weddingDate = new Date("2027-01-28T00:00:00+05:30").getTime();
+
+function updateCountdown() {
+  const now = Date.now();
+  const difference = weddingDate - now;
+
+  if (difference <= 0) {
+    document.getElementById("days").textContent = "00";
+    document.getElementById("hours").textContent = "00";
+    document.getElementById("minutes").textContent = "00";
+    document.getElementById("seconds").textContent = "00";
+    document.getElementById("countdown-message").textContent =
+      "இன்று திருமண நாள்! வாழ்த்துகள்!";
+    return;
+  }
+
+  const days = Math.floor(difference / (1000 * 60 * 60 * 24));
+  const hours = Math.floor((difference / (1000 * 60 * 60)) % 24);
+  const minutes = Math.floor((difference / (1000 * 60)) % 60);
+  const seconds = Math.floor((difference / 1000) % 60);
+
+  document.getElementById("days").textContent = days;
+  document.getElementById("hours").textContent = String(hours).padStart(2, "0");
+  document.getElementById("minutes").textContent = String(minutes).padStart(2, "0");
+  document.getElementById("seconds").textContent = String(seconds).padStart(2, "0");
 }
-tick();setInterval(tick,1000);
-const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add("visible");observer.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+// Scroll reveal animation
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("show");
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll(".fade").forEach(element => {
+  observer.observe(element);
+});
 </script>
-</body></html>
+
+</body>
+</html>
